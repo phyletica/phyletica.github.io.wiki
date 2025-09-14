@@ -17,3 +17,4 @@
 
 -   [Douglas and Bouckaert 2022. Quantitatively defining species boundaries](https://doi.org/10.1038/s42003-022-03723-z) (Jamie)
 -   [Stoltz et al. 2021. Bayesian inference of species trees using diffusion models](https://doi.org/10.1093/sysbio/syaa051) (Jamie)
+-   Deng et al. 2025. [Robust and accurate Bayesian inference of genome-wide genealogies for hundreds of genomes](https://doi.org/10.1038/s41588-025-02317-9)
