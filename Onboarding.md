@@ -5,7 +5,7 @@
 -   Training
     -   IACUC
     -   Lab safety
-    -   Reponsible conduct of research (RCR)
+    -   Responsible conduct of research (RCR)
     -   IT training
 -   Location of lab protocols
 -   Overview of lab resources
@@ -14,9 +14,11 @@
 -   Suggested courses
 -   Suggested readings, videos, tutorials
 -   Extramural resources
+    -   Recommended conferences
     -   Workshops
     -   Funding sources
 -   Intramural resources
+    -   Summer funding
     -   Eg, funding through museum
 -   Link to DBS grad handbook
 -   Expectations for progress (quals, proposal, etc)
