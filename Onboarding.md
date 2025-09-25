@@ -1,0 +1,22 @@
+# Phyletica Onboarding
+
+-   Intro to AU HPC resources
+-   Intro to AL super computer
+-   Training
+    -   IACUC
+    -   Lab safety
+    -   Reponsible conduct of research (RCR)
+    -   IT training
+-   Location of lab protocols
+-   Overview of lab resources
+-   Lab data protocols
+    -   Locations and expectations
+-   Suggested courses
+-   Suggested readings, videos, tutorials
+-   Extramural resources
+    -   Workshops
+    -   Funding sources
+-   Intramural resources
+    -   Eg, funding through museum
+-   Link to DBS grad handbook
+-   Expectations for progress (quals, proposal, etc)
