@@ -6,7 +6,7 @@
 | 1 | Processing and assembling RADseq data via tools like [iPyrad](https://ipyrad.readthedocs.io/en/master/) and [Stacks](https://catchenlab.life.illinois.edu/stacks/)
 | 2 | [Alencar et al. 2024. Evol Letters. Opportunity begets opportunity to drive macroevol dynamics](https://doi.org/10.1093/evlett/qrae022) |
 | 2 | Processing and assembling RADseq data via tools like [iPyrad](https://ipyrad.readthedocs.io/en/master/) and [Stacks](https://catchenlab.life.illinois.edu/stacks/) |
-| 3 |  |
+| 3 | [Beerli & Felsenstein. 1999. Migrate paper](https://doi.org/10.1093/genetics/152.2.763) |
 | 3 |  |
 | 4 |  |
 | 4 |  |
@@ -15,6 +15,7 @@
 
 # Discussion ideas
 
+-   [Beerli et al. 2019. MIGRATE protocol paper](https://doi.org/10.1002/cpbi.87)
 -   [Douglas and Bouckaert 2022. Quantitatively defining species boundaries](https://doi.org/10.1038/s42003-022-03723-z) (Jamie)
 -   [Stoltz et al. 2021. Bayesian inference of species trees using diffusion models](https://doi.org/10.1093/sysbio/syaa051) (Jamie)
 -   Deng et al. 2025. [Robust and accurate Bayesian inference of genome-wide genealogies for hundreds of genomes](https://doi.org/10.1038/s41588-025-02317-9)
