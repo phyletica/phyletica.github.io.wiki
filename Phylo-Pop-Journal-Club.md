@@ -7,10 +7,10 @@
 | 2 | [Alencar et al. 2024. Evol Letters. Opportunity begets opportunity to drive macroevol dynamics](https://doi.org/10.1093/evlett/qrae022) |
 | 2 | Processing and assembling RADseq data via tools like [iPyrad](https://ipyrad.readthedocs.io/en/master/) and [Stacks](https://catchenlab.life.illinois.edu/stacks/) |
 | 3 | [Beerli & Felsenstein. 1999. Migrate paper](https://doi.org/10.1093/genetics/152.2.763) |
-| 3 |  |
-| 4 |  |
-| 4 |  |
-| 5 |  |
+| 3 | Migrate analyses of migration rates |
+| 4 | [Noskova et al. 2023. GADMA2 paper](https://doi.org/10.1093/gigascience/giad059) |
+| 4 | Migrate and GADMA analyses |
+| 5 | [Stoltz et al. 2021. Bayesian inference of species trees using diffusion models](https://doi.org/10.1093/sysbio/syaa051) |
 | 5 |  |
 
 # Discussion ideas
