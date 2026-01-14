@@ -1,0 +1,24 @@
+# Spring 2026
+
+| Week | Topic | Notes |
+|------|-------|-------|
+| Jan 21 | Feedback for Natalies' REU applications |   |
+| Jan 28 | TBD |   |
+| Feb 4 | TBD |   |
+| Feb 11 | TBD |   |
+| Feb 18 | TBD |   |
+| Feb 25 | TBD |   |
+| Mar 11 | TBD |   |
+| Mar 18 | TBD |   |
+| Mar 25 | TBD |   |
+| Apr 1 | TBD |   |
+| Apr 8 | TBD |   |
+| Apr 15 | TBD |   |
+| Apr 22 | TBD |   |
+| Apr 29 | TBD |   |
+
+# Discussion ideas
+
+-   [Beerli et al. 2019. MIGRATE protocol paper](https://doi.org/10.1002/cpbi.87)
+-   [Douglas and Bouckaert 2022. Quantitatively defining species boundaries](https://doi.org/10.1038/s42003-022-03723-z) (Jamie)
+-   Deng et al. 2025. [Robust and accurate Bayesian inference of genome-wide genealogies for hundreds of genomes](https://doi.org/10.1038/s41588-025-02317-9)
