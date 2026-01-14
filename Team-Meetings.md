@@ -8,7 +8,7 @@
 | Feb 11 | TBD |   |
 | Feb 18 | TBD |   |
 | Feb 25 | TBD |   |
-| Mar 11 | TBD |   |
+| Mar 11 | **Spring Break** | No meeting |
 | Mar 18 | TBD |   |
 | Mar 25 | TBD |   |
 | Apr 1 | TBD |   |
