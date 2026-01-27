@@ -77,7 +77,7 @@ blurb about STAR grants from the
 - 	<https://herpetologistsleague.org/wp-content/uploads/2020/06/2020Jones-Lovich.pdf>
 
 # AGA EECG Research Award
--	Deadline: TBA (December)
+-	Deadline: Jan 15 (2026)
 - 	Amount: \$5,000 - \$10,000
 -  <https://www.theaga.org/announcements-and-awards.htm>
 
@@ -155,3 +155,9 @@ blurb about STAR grants from the
 -   \$600 to attend JMIH meeting
 -   Deadline: May 20
 -   <https://asih.org/student-awards/clark-hubbs-student-travel-awards>
+
+# Carlos C. Campbell Memorial Fellowship
+-   Up to \$7500
+-   Any natural history research in the Great Smoky Mountains National Park
+-   Deadline: Dec 20
+-   <https://www.gsmca.org/memorial-fellowships/carlos-c-campbell-memorial-fellowship/>
