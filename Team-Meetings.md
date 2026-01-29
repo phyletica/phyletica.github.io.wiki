@@ -3,7 +3,7 @@
 | Week | Topic | Notes |
 |------|-------|-------|
 | Jan 21 | Feedback for Natalies' REU applications |   |
-| Jan 28 | TBD |   |
+| Jan 28 | CVs and resumes: strategies and feedback |   |
 | Feb 4 | TBD |   |
 | Feb 11 | TBD |   |
 | Feb 18 | TBD |   |
