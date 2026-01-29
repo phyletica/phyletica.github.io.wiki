@@ -3,7 +3,7 @@
 | Week | Topic | Notes |
 |------|-------|-------|
 | Jan 21 | Feedback for Natalies' REU applications |   |
-| Jan 28 | CVs and resumes: strategies and feedback |   |
+| Jan 28 | CVs and resumes: strategies and feedback | See "lab-CVs" Box folder for slides, notes, and examples |
 | Feb 4 | TBD |   |
 | Feb 11 | TBD |   |
 | Feb 18 | TBD |   |
