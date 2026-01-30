@@ -4,8 +4,8 @@
 |------|-------|-------|
 | Jan 21 | Feedback for Natalies' REU applications |   |
 | Jan 28 | CVs and resumes: strategies and feedback | See "lab-CVs" Box folder for slides, notes, and examples |
-| Feb 4 | Discussing: [Quartet inference from SNP data under the coalescent model](https://doi.org/10.1093/bioinformatics/btu530) |   |
-| Feb 11 | TBD |   |
+| Feb 4 | Walking through doc with summaries of lab projects |   |
+| Feb 11 | Discussing: [Quartet inference from SNP data under the coalescent model](https://doi.org/10.1093/bioinformatics/btu530) |   |
 | Feb 18 | TBD |   |
 | Feb 25 | TBD |   |
 | Mar 11 | **Spring Break** | No meeting |
