@@ -6,8 +6,9 @@
 | Jan 28 | CVs and resumes: strategies and feedback | See "lab-CVs" Box folder for slides, notes, and examples |
 | Feb 4 | Walking through doc with summaries of lab projects |   |
 | Feb 11 | Discussing: [Quartet inference from SNP data under the coalescent model](https://doi.org/10.1093/bioinformatics/btu530) |   |
-| Feb 18 | TBD |   |
-| Feb 25 | TBD |   |
+| Feb 18 | Moving to STEM-Ag building? | Yes, we are  |
+| Feb 25 | Canceled | Alabama Mollusk meeting in Montgomery  |
+| Mar 4 | Discussing: [Mud and rainbow snake phylogeography](https://doi.org/10.1016/j.ympev.2025.108482) | Happy to move date if anyone needs feedback on anything |
 | Mar 11 | **Spring Break** | No meeting |
 | Mar 18 | TBD |   |
 | Mar 25 | TBD |   |
