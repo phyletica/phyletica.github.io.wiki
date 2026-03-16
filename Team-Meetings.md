@@ -10,7 +10,7 @@
 | Feb 25 | Canceled | Alabama Mollusk meeting in Montgomery  |
 | Mar 4 | Discussing: [Mud and rainbow snake phylogeography](https://doi.org/10.1016/j.ympev.2025.108482) | Happy to move date if anyone needs feedback on anything |
 | Mar 11 | **Spring Break** | No meeting |
-| Mar 18 | TBD |   |
+| Mar 18 | Discussing: [An indy heterotachy model](https://doi.org/10.1016/j.ympev.2007.06.020) | Happy to reschedule if anyone needs feedback on anything |
 | Mar 25 | TBD |   |
 | Apr 1 | TBD |   |
 | Apr 8 | TBD |   |
