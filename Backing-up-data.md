@@ -1,0 +1,53 @@
+# Best practices for backing up data
+
+To keep this page more concrete,
+I will focus on backing up RADseq data.
+However, the basic idea of these best practices apply to all types of data.
+
+## Backup raw data to Box ASAP
+
+As soon as possible after your receive your data, back it up to our shared
+data-backup Box folder along with all the relevant ancillary information (e.g.,
+sample barcodes, I7 indices, etc.).
+Please see
+[this page](Rclone-Box-Access)
+for how to use rclone to copy large data to Box
+and
+[this page](Using-the-Phyletica-Box-Folers)
+for how to organize your data.
+
+## Archive your data ASAP
+
+As soon as you have your data demultiplexed,
+submit it to the appropriate archival location
+(the Sequence Read Archive [SRA] for RADseq data)
+with an embargo in place.
+Most archival locations, like the SRA, allow you to embargo your data until
+after you finish the project.
+
+The benefits of doing this early include:
+
+1.  All the relevant information you need to submit is the most fresh in your
+    mind when you've just demultiplexed all the data.
+    It's a big pain to try to dig up/remember all this info many months later
+    when you are getting ready to submit your manuscript.
+2.  It creates a very safe, secure, permanent backup of your data.
+    Box is great, but it has some weaknesses, so it's best not to have all your
+    eggs in that one basket.
+    Also, AU could decide to stop using Box at any point and the data are only
+    accessible to current students/employees.
+    That isn't a short-term risk, but will you be able to access the Box data
+    in 5 or 10 years, or after you leave AU?
+    An archive like the SRA ensures you will always have access to the data.
+
+## Keep a project Git repo
+
+Use Git to track all aspects of the project that you can.
+Git doesn't work well with large data files,
+so use Box and the SRA to house those,
+but all the info and scripts needed to reproduce your results
+from the SRA/Box data should be tracked in your repo with good documentation.
+Think of the project's Git repo as your lab notebook for all the work you do
+outside the lab.
+By the way, please keep digital copies of your lab notebook in the project's
+backup folder on Box.
