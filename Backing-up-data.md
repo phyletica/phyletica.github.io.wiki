@@ -13,7 +13,7 @@ Please see
 [this page](Rclone-Box-Access)
 for how to use rclone to copy large data to Box
 and
-[this page](Using-the-Phyletica-Box-Folers)
+[this page](Using-the-Phyletica-Box-Folders)
 for how to organize your data.
 
 ## Archive your data ASAP
