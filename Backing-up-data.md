@@ -51,3 +51,6 @@ Think of the project's Git repo as your lab notebook for all the work you do
 outside the lab.
 By the way, please keep digital copies of your lab notebook in the project's
 backup folder on Box.
+
+For more about this subject, please checkout
+[this section of the wiki](Using-the-Phyletica-Box-Folders#how-does-the-backup-folder-relate-to-reproducible-practices).
