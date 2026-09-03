@@ -2,13 +2,14 @@ Welcome to the Phyletica Lab Wiki!
 
 Topics:
 
+-   [Phyletica Lab Expectations](Phyletica-Lab-Expectations)
 -   [Team meetings](Team-Meetings)
 -   [Phylo-pop journal club](Phylo-Pop-Journal-Club)
 -   [Intro materials](Intro-Materials)
+-   [Best practices for backing up project data](Backing-up-data)
 -   Phyletica Lab shared Box folders
     -   [Using our Box folders](Using-the-Phyletica-Box-Folders)
     -   [Accessing Box storage from command line](Rclone-Box-Access)
--   [Best practices for backing up project data](Backing-up-data)
 -   [Funding opportunities](Funding-Opportunities)
 -   [Training requirements](Lab-Training)
 -   [Onboarding info](Onboarding)

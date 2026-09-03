@@ -1,3 +1,29 @@
+# Discussion ideas
+
+-   Blassel et al. [Likelihood-free inference of phylogenetic tree posterior distributions](https://arxiv.org/abs/2510.12976) (Jamie)
+-   [Beerli et al. 2019. MIGRATE protocol paper](https://doi.org/10.1002/cpbi.87)
+-   [Douglas and Bouckaert 2022. Quantitatively defining species boundaries](https://doi.org/10.1038/s42003-022-03723-z) (Jamie)
+-   Deng et al. 2025. [Robust and accurate Bayesian inference of genome-wide genealogies for hundreds of genomes](https://doi.org/10.1038/s41588-025-02317-9)
+
+# Fall 2026
+
+| Week | Topic | Notes |
+|------|-------|-------|
+| Sep 3  | Lab wiki |   |
+| Sep 10 | TBD |   |
+| Sep 17 | **No lab meeting** |   |
+| Oct 1  | TBD |   |
+| Oct 8  | **Fall Break** |   |
+| Oct 15 | TBD |   |
+| Oct 22 | TBD |   |
+| Oct 29 | TBD |   |
+| Nov 5  | TBD |   |
+| Nov 12 | TBD |   |
+| Nov 19 | TBD |   |
+| Nov 26 | **Thanksgiving Break** |   |
+| Dec 3  | TBD |   |
+| Dec 10 | TBD |   |
+
 # Spring 2026
 
 | Week | Topic | Notes |
@@ -17,10 +43,3 @@
 | Apr 15 | TBD |   |
 | Apr 22 | TBD |   |
 | Apr 29 | TBD |   |
-
-# Discussion ideas
-
--   Blassel et al. [Likelihood-free inference of phylogenetic tree posterior distributions](https://arxiv.org/abs/2510.12976) (Jamie)
--   [Beerli et al. 2019. MIGRATE protocol paper](https://doi.org/10.1002/cpbi.87)
--   [Douglas and Bouckaert 2022. Quantitatively defining species boundaries](https://doi.org/10.1038/s42003-022-03723-z) (Jamie)
--   Deng et al. 2025. [Robust and accurate Bayesian inference of genome-wide genealogies for hundreds of genomes](https://doi.org/10.1038/s41588-025-02317-9)
