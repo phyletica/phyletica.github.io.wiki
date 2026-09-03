@@ -1,5 +1,17 @@
 # Training Requirements
 
+## Responsible Conduct of Research (RCR) Training
+
+RCR training is required for everyone doing research at AU.
+It is done via via a third-party "CITI Program" website.
+Here are instructions for how to register and enroll in ACU courses via CITI:
+
+-   [https://cws.auburn.edu/ovpr/pm/compliance/CITI-SSO](https://cws.auburn.edu/ovpr/pm/compliance/CITI-SSO)
+
+The module you need to take via the CITI website is called:
+
+-   AU Basic RCR Training for ALL Faculty, Staff, Postdocs, and Students
+
 ## BioRAFT Lab Safety Training
 
 Most of our lab safety training is tracked through
@@ -48,7 +60,9 @@ Modules to take via the CITI website include:
 
 1.  Working with the IACUC
 2.  Post Approval Monitoring (PAM)
-3.  AU Basic RCR Training for ALL Faculty, Staff, Postdocs, and Students
+3.  AU Basic RCR Training for ALL Faculty, Staff, Postdocs, and Students (NOTE:
+    If you did your RCR training above, you should have already completed this
+    module)
 4.  Collecting Blood Samples
 5.  Wildlife Research
 6.  Working with Reptiles in a Research Setting
@@ -56,21 +70,6 @@ Modules to take via the CITI website include:
 
 **Please keep an electronic copy of the certificate you earn after completing
 each module, and send me a copy as well.**
-
-## Responsible Conduct of Research (RCR) Training
-
-NOTE: This is listed under the IACUC training, so if you completed all the
-modules listed under that section, you have already completed RCR training.
-
-RCR training is required for every doing research at AU.
-It is done via via a third-party "CITI Program" website.
-Here's instructions for how to register and enroll in ACU courses via CITI:
-
--   [https://cws.auburn.edu/ovpr/pm/compliance/CITI-SSO](https://cws.auburn.edu/ovpr/pm/compliance/CITI-SSO)
-
-The module you need to take via the CITI website is called:
-
--   AU Basic RCR Training for ALL Faculty, Staff, Postdocs, and Students
 
 
 ## Driver and Van Safety
