@@ -20,8 +20,9 @@ for how to organize your data.
 
 As soon as you have your data demultiplexed,
 submit it to the appropriate archival location
-(the Sequence Read Archive [SRA] for RADseq data)
 with an embargo in place.
+The [Sequence Read Archive (SRA)](https://www.ncbi.nlm.nih.gov/sra/docs/submitportal/)
+will be the best archive for most of our seqeuncing data.
 Most archival locations, like the SRA, allow you to embargo your data until
 after you finish the project.
 
