@@ -4,6 +4,8 @@
 -   [Beerli et al. 2019. MIGRATE protocol paper](https://doi.org/10.1002/cpbi.87)
 -   [Douglas and Bouckaert 2022. Quantitatively defining species boundaries](https://doi.org/10.1038/s42003-022-03723-z) (Jamie)
 -   Deng et al. 2025. [Robust and accurate Bayesian inference of genome-wide genealogies for hundreds of genomes](https://doi.org/10.1038/s41588-025-02317-9)
+-   Zhang et al. 2025. [CASTER: Direct species tree inference from whole-genome alignments](https://doi.org/10.1126/science.adk9688)
+-   Soewongsono et al. 2026. [Inferring epidemiological parameters under an infectious phylogeography model with visitor dynamics](https://doi.org/10.1073/pnas.2535042123)
 
 # Fall 2026
 
