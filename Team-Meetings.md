@@ -6,6 +6,7 @@
 -   Deng et al. 2025. [Robust and accurate Bayesian inference of genome-wide genealogies for hundreds of genomes](https://doi.org/10.1038/s41588-025-02317-9)
 -   Zhang et al. 2025. [CASTER: Direct species tree inference from whole-genome alignments](https://doi.org/10.1126/science.adk9688)
 -   Soewongsono et al. 2026. [Inferring epidemiological parameters under an infectious phylogeography model with visitor dynamics](https://doi.org/10.1073/pnas.2535042123)
+-   Douglas et al. 2025. [Evolution is coupled with branching across many granularities of life](https://doi.org/10.1098/rspb.2025.0182)
 
 # Fall 2026
 
