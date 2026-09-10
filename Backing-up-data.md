@@ -7,14 +7,28 @@ However, the basic idea of these best practices apply to all types of data.
 ## Backup raw data to Box ASAP
 
 As soon as possible after your receive your data, back it up to our shared
-data-backup Box folder along with all the relevant ancillary information (e.g.,
-sample barcodes, I7 indices, etc.).
+data-backup Box folder along with all the relevant associated data (see next
+section).
+
 Please see
 [this page](Rclone-Box-Access)
 for how to use rclone to copy large data to Box
 and
 [this page](Using-the-Phyletica-Box-Folders)
 for how to organize your data.
+
+## Associated data to inlcude with raw sequence data
+
+The data that should be backed up with your raw seqeuence data inlude:
+
+-   All info needed to demultiplex the raw data (sample barcodes, I7 indices,
+    etc.)
+-   The demultiplexed sequence reads
+-   Sample data about all the individuals included in the sequence data. This
+    should include collection data and museum ID numbers (or field ID Numbers
+    if museum ID numbers are not available).
+-   Digital copies of your lab notebook
+-   Any assocated lab data (E.g., DNA extraction concentrations)
 
 ## Archive your data ASAP
 

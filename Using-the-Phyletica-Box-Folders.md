@@ -39,10 +39,14 @@ The `core-backup` folder is meant to hold the core data for the project.
 For a RADseq project, this should include:
 
 -   The raw data returned by the sequencing facility
--   Sample barcodes and I7 indices
+-   Sample barcodes and I7 indices (all info needed to demultiplex sequences)
 -   The demultiplexed sequence reads
 -   Digital copies of your lab notebook
 -   Data archive info (e.g., Sequence Read Archive identifiers)
+-   Sample data about all the individuals included in the sequence data. This
+    should include collection data and museum ID numbers (or field ID Numbers
+    if museum ID numbers are not available).
+-   Any assocated lab data (E.g., DNA extraction concentrations)
 
 These are the core data that will never change.
 
@@ -60,7 +64,7 @@ These are not the core data, but would be a pain in the butt to reproduce.
 I strongly encourage you to use Git to version-control your projects.
 However, Git is not great for very large or non-text files;
 it's not designed for these.
-So, I encourage you to used Git to form the infrastructure for your project.
+So, I encourage you to use Git to form the infrastructure for your project.
 The git repository should contain all the code and information needed
 to process and analyze the data for the project.
 However, if your data or some of the analysis outputs are too large for git,
