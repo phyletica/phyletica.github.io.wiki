@@ -7,6 +7,9 @@
 -   Zhang et al. 2025. [CASTER: Direct species tree inference from whole-genome alignments](https://doi.org/10.1126/science.adk9688)
 -   Soewongsono et al. 2026. [Inferring epidemiological parameters under an infectious phylogeography model with visitor dynamics](https://doi.org/10.1073/pnas.2535042123)
 -   Douglas et al. 2025. [Evolution is coupled with branching across many granularities of life](https://doi.org/10.1098/rspb.2025.0182)
+-   Pekar et al. 2025. [The recency and geographical origins of the bat viruses ancestral to SARS-CoV and SARS-CoV-2](https://doi.org/10.1016/j.cell.2025.03.035)
+-   Speidel et al. 2025. [High-resolution genomic history of early medieval Europe](https://doi.org/10.1038/s41586-024-08275-2)
+-   Caravagna et al. 2026. [A guide to understanding tumour evolution through the lens of population genetics](https://doi.org/10.1038/s41568-026-00973-5)
 
 # Fall 2026
 
