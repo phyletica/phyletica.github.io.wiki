@@ -31,7 +31,7 @@ blurb about STAR grants from the
 -   Deadline: May 18 2026
 -   R. C. Lewontin Early Award: Up to \$2,500
 -   Rosemary Grant Advanced Award: Up to \$3,500
-   -   for PhD students in their 3rd+ year
+      -  for PhD students in their 3rd+ year
 -   <https://www.evolutionsociety.org/content/society-awards-and-prizes/graduate-research-excellence-grants.html>
 
 # SICB Grants in Aid of Research & Fellowship of Graduate Student Travel
