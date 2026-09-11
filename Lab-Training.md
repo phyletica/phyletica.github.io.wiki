@@ -4,9 +4,9 @@
 
 RCR training is required for everyone doing research at AU.
 It is done via via a third-party "CITI Program" website.
-Here are instructions for how to register and enroll in ACU courses via CITI:
 
--   [https://cws.auburn.edu/ovpr/pm/compliance/CITI-SSO](https://cws.auburn.edu/ovpr/pm/compliance/CITI-SSO)
+Please visit
+[this site for instructions to register and enroll in CITI courses](https://research.auburn.edu/research-administration/compliance/ori/rcr).
 
 The module you need to take via the CITI website is called:
 
@@ -40,15 +40,13 @@ IACUC training is required for any work with vertebrate animals.
 This includes adding to the museum's collections and handling our outreach
 animals during outreach events.
 
-Here is a summary of the IACUC training requirements:
-
--   [https://cws.auburn.edu/OVPR/pm/compliance/iacuc/training](https://cws.auburn.edu/OVPR/pm/compliance/iacuc/training)
+[This page](https://research.auburn.edu/research-administration/compliance/iacuc/training.php)
+provides an overview of required IACUC training.
 
 Animal Care and Use (ACU) training is done via a third-party "CITI Program"
-website. Here's instructions for how to register and enroll in ACU courses via
-CITI:
-
--   [https://cws.auburn.edu/ovpr/pm/compliance/CITI-SSO](https://cws.auburn.edu/ovpr/pm/compliance/CITI-SSO)
+website.
+[This page](https://research.auburn.edu/research-administration/compliance/iacuc/training.php)
+has information about how to enroll with CITI and enroll in courses.
 
 During enrollment, you might be prompted to select the type of research you do. If so, choose:
 
