@@ -18,6 +18,7 @@
 | Sep 3  | Lab wiki |   |
 | Sep 10 | TBD |   |
 | Sep 17 | **No lab meeting** |   |
+| Sep 24 | Smith & Hahn 2026. [Lineage-specific duplicates mitigate long-branch attraction](https://doi.org/10.1093/sysbio/syaf089) |   |
 | Oct 1  | TBD |   |
 | Oct 8  | **Fall Break** |   |
 | Oct 15 | TBD |   |
