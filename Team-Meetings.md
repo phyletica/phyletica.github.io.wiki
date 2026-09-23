@@ -10,6 +10,7 @@
 -   Pekar et al. 2025. [The recency and geographical origins of the bat viruses ancestral to SARS-CoV and SARS-CoV-2](https://doi.org/10.1016/j.cell.2025.03.035)
 -   Speidel et al. 2025. [High-resolution genomic history of early medieval Europe](https://doi.org/10.1038/s41586-024-08275-2)
 -   Caravagna et al. 2026. [A guide to understanding tumour evolution through the lens of population genetics](https://doi.org/10.1038/s41568-026-00973-5)
+-   Varilly et al. 2026. [Scalable near-real-time Bayesian phylogenetics](https://www.nature.com/articles/s41586-026-11012-6)
 
 # Fall 2026
 
