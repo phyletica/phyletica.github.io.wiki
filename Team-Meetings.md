@@ -11,6 +11,10 @@
 -   Speidel et al. 2025. [High-resolution genomic history of early medieval Europe](https://doi.org/10.1038/s41586-024-08275-2)
 -   Caravagna et al. 2026. [A guide to understanding tumour evolution through the lens of population genetics](https://doi.org/10.1038/s41568-026-00973-5)
 -   Varilly et al. 2026. [Scalable near-real-time Bayesian phylogenetics](https://www.nature.com/articles/s41586-026-11012-6)
+-   Caetano et al. 2018. [Hidden state models improve state-dependent diversification approaches](https://doi.org/10.1111/evo.13602)
+-   Tarasov & Uyeda. 2026. [Unidentifiability and false-positive inference in state-dependent diversification models](https://doi.org/10.1038/s41467-026-75829-5)
+-   Boyko. 2026. [Automatic discovery of optimal discrete character models](https://doi.org/10.1093/sysbio/syag018)
+-   Herrera-Alsina et al. 2019. [Detecting the dependence of diversification on multiple traits from phylogenetic trees and trait data](https://doi.org/10.1093/sysbio/syy057)
 
 # Fall 2026
 
