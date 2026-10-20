@@ -13,8 +13,8 @@ directory of our lab's shared Box folder.
     good and a more modern substitute for Gillespie's book
 -   I recommend Dick Hudson's 1990 chapter on the coalescent (you can find it
     in the lab Box folder)
--   Ziheng Yang gives a nice intro the the coalescent in Chapter 9 of his book,
-    *Molecular Evolution: A Statistical Approach*. (you cna find this in the
+-   Ziheng Yang gives a nice intro to the coalescent in Chapter 9 of his book,
+    *Molecular Evolution: A Statistical Approach*. (you can find this in the
     lab Box folder).
 
 # Phylogenetics
@@ -43,15 +43,40 @@ Brian O'Meara's open graduate course on phylogenetics methods, [Phylometh](https
 # Math primers for the theory side of phylogenetics and evolution
 
 Fantastic video series by 3Blue1Brown (Grant Sanderson).
-All of his videos are on YouTube, but I prefer to access them through the [3blue1brown website](https://www.3blue1brown.com/) because I find it better organized and there are tutorials below some of the videos.
-If you go to his site and scroll down to the topics you can find the video series below (but I can't link directly to them, so below I'm linking to the YouTube playlists, but again I think going to his website provides a better experience).
+All of his videos are on YouTube, but I prefer to access them through the
+[3blue1brown website](https://www.3blue1brown.com/)
+because I find it better organized and there are tutorials below some of the
+videos.
+If you go to his site and scroll down to the topics you can find the video
+series below (but I can't link directly to them, so below I'm linking to the
+YouTube playlists, but again I think going to his website provides a better
+experience).
 
 -   [Essence of linear algebra](https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab)
 -   [Essence of calculus](https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr)
 -   [Neural Networks](https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi)
 
-Sally Otto's book *A Biologist's Guide to Mathematical Modeling in Ecology and Evolution* (See lab Box folder)
+Sally Otto's book *A Biologist's Guide to Mathematical Modeling in Ecology and
+Evolution* (See lab Box folder)
 
+# Statistics
+
+A good intro stats textbook: *The Analysis of Biological Data* by Whitlock and
+Schlutter. 
+
+I've heard good things about Richard McElreath's *Statistical Rethinking*.
+Richard has
+[the course he teaches from this book on GitHub](https://github.com/rmcelreath/stat_rethinking_2026).
+All the lectures are on YouTube; links provided from the course's
+[GitHub repo](https://github.com/rmcelreath/stat_rethinking_2026).
+
+I've also heard good things about *An Introduction to Statistical Learning* by
+James, Witten, Hastie, Tibshirani, and Taylor.
+We have a copy of this in our lab Box folder.
+
+Ziheng Yang gives a nice intro to Bayesian theory in Chapter 6 of his book,
+*Molecular Evolution: A Statistical Approach*. (you can find this in the lab
+Box folder).
 
 # Computational basics
 
