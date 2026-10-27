@@ -27,7 +27,7 @@
 | Oct 8  | **Fall Break** |   |
 | Oct 15 | [Douglas and Bouckaert 2022. Quantitatively defining species boundaries](https://doi.org/10.1038/s42003-022-03723-z) |   |
 | Oct 22 | TBD |   |
-| Oct 29 | TBD |   |
+| Oct 29 | [Stokes et al. 2023. Erosion heterogeneous rock drives diversification in Appalachian fishes](https://doi.org/10.1126/science.add9791) |   |
 | Nov 5  | TBD |   |
 | Nov 12 | TBD |   |
 | Nov 19 | TBD |   |
