@@ -362,7 +362,6 @@ Because I wrote a script to do it, I could submit it as a job on the cluster,
 so I didn't have to wait for the copy to finish.
 
 ```bash
-create it
 
 #! /bin/bash
 
@@ -371,7 +370,7 @@ set -e
 # Create a variable for the Box backup destination folder
 core_backup_path="aubox_phyletica_data:abronia-sternotherus-rad/core-backup"
 
-# Use rclone to check if the destination folder exists, and if it doesn't, #
+# Use rclone to check if the destination folder exists, and if it doesn't,
 # create it
 if ! rclone lsd "$core_backup_path" > /dev/null 2>&1
 then
